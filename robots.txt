@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spa-hubs.github.io/Relex/sitemap.xml
